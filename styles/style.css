@@ -1,0 +1,37 @@
+body
+{
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+#header
+{
+    background-color: darkgreen;
+    text-align: center;
+    font-size: 50px;
+}
+
+#corpo
+{
+    text-align: center;
+    text-decoration: line-through;
+    font-size: 30px;
+}
+
+.sobre
+{
+    color: aqua;
+}
+
+.experiencias
+{
+    color: brown;
+}
+
+.pe
+{
+    text-align: center;
+    text-decoration: underline;
+}
